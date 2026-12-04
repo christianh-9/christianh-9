@@ -3,7 +3,7 @@
   <sub>CS @ UC Irvine · Backend-focused full-stack developer</sub>
 </h2>
 
-###
+<br>
 
 <div align="center">
   <!-- Languages -->
@@ -22,6 +22,8 @@
   <!-- Frameworks & Libraries -->
   <img src="https://skillicons.dev/icons?i=fastapi" height="60" alt="fastapi logo" />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo" />
+  <img width="12" />
   <!-- Developer Tools -->
   <img src="https://skillicons.dev/icons?i=git" height="60" alt="git logo" />
   <img width="12" />
@@ -39,7 +41,7 @@
   <img src="https://skillicons.dev/icons?i=redis" height="60" alt="redis logo" />
 </div>
 
-###
+<br>
 
 <div data-importer="socials" align="center">
   <a href="https://www.linkedin.com/in/christianh9" target="_blank">
@@ -53,10 +55,17 @@
   </a>
 </div>
 
-###
+<br>
 
-<br clear="both">
+<div align="center">
+  <img src="https://raw.githubusercontent.com/christianh-9/christianh-9/languages-output/languages.svg" height="150" alt="languages graph" />
+</div>
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/christianh-9/christianh-9/snake-output/snake.svg" alt="Snake animation" />
+<br>
 
-###
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christianh-9/christianh-9/snake-output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/christianh-9/christianh-9/snake-output/snake.svg" alt="Snake animation" />
+  </picture>
+</div>
